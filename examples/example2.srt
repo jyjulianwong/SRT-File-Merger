@@ -1,0 +1,12 @@
+1
+00:00:01,000 --> 00:00:03,500
+This is from the second file
+
+2
+00:00:04,000 --> 00:00:06,500
+Another subtitle from file 2
+
+3
+00:00:07,000 --> 00:00:09,500
+Last subtitle from file 2
+
